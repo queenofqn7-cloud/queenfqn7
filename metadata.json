@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Pulse",
+  "description": "Kinetic Pulse 2024 - A modern, brutalist-inspired event registration & info platform featuring timers, schedule, speakers, and live ticket bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
